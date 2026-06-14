@@ -1,0 +1,86 @@
+/* Screen {
+    background: black;
+    color: black;
+} */
+
+Button {
+    background: grey;
+    color: white;
+    border: solid black;
+    height: 05;
+    width: 10;
+
+}
+
+Button.-success {
+    background: green;
+    color: white;
+    dock: left;
+
+
+}
+
+Button.-error {
+    background: red;
+    color: white;
+    dock: left;
+    display: none;
+
+}
+
+Stopwatch {
+    layout: horizontal;
+    width: 100;
+    height: 10;
+    background: yellow;
+    /* margin: 1; */
+    background: $boost;
+    /* padding:1; */
+}
+
+/* ScrollableContainer {
+    height: 15;
+    border: solid green;
+} */
+#stopwatches {
+    height: 100%;
+}
+
+Button.reset {
+    color: black;
+    dock: right;
+
+}strong
+
+TimeDisplay {
+    height: 5;
+
+    background: orange;
+    content-align: center middle;
+    text-opacity: 60%;
+    color: black;
+
+}
+
+/* .hidden{
+    display: none;
+} */
+Stopwatch Button {
+    width: 32;
+}
+
+Stopwatch.started #start_btn {
+    display: none;
+}
+
+Stopwatch.started #stop_btn {
+    display: block;
+}
+
+Stopwatch.started #reset_btn {
+    display: block;
+}
+
+Stopwatch.started #time {
+    display: block;
+}
