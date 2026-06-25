@@ -24,7 +24,7 @@ A terminal-based multi-stopwatch application built using Python and Textual.
 Clone the repository:
 
 ```bash
-git clone <your-repository-url>
+git clone <https://github.com/dipanshu-bot/multi-stopwatch-textual.git>
 cd stopwatch
 ```
 
